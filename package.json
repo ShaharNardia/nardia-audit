@@ -1,0 +1,35 @@
+{
+  "name": "nardia-audit",
+  "version": "1.0.0",
+  "description": "PCI-DSS 4.0.1 Req 6.4.3, EAA JS Overlay, EU CRA security.txt, and OpenAI ACP / Google UCP Agentic Storefront diagnostic CLI by Nardia Tech.",
+  "type": "module",
+  "bin": {
+    "nardia-audit": "./bin/nardia-audit.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "pci-dss-4.0.1",
+    "req-6.4.3",
+    "sri",
+    "eaa",
+    "accessibility-overlay",
+    "eu-cra",
+    "security-txt",
+    "agentic-commerce",
+    "openai-acp",
+    "google-ucp"
+  ],
+  "author": "Nardia Tech <shahar.nardia@gmail.com> (https://nardia-tech.web.app)",
+  "homepage": "https://nardia-tech.web.app/audit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShaharNardia/nardia-audit.git"
+  },
+  "license": "MIT"
+}
